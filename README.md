@@ -3,10 +3,6 @@
 ## Project Overview
 This project implements a complete Hardware/Software Co-Design system for **AES-128 Encryption** using an SoC FPGA (System on Chip). The design leverages the **ARM Cortex-A9 HPS (Hard Processor System)** for control and validation, while offloading the computationally intensive encryption task to the **FPGA fabric** to achieve high performance and flexibility.
 
-Developed at the **University of Texas at Dallas** for the course *Design and Analysis of Reconfigurable Systems (EEDG/CE 6370)*.
-
-**Project Date:** Fall 2025  
-**Supervisor:** Prof. Dr. Benjamin Carrion Schaefer  
 **Author:**
  Khayati
 
@@ -43,6 +39,5 @@ The FPGA implementation yielded the following resource usage:
     * Enter plaintext when prompted.
     * The system will display the Key, Original Plaintext, Hardware Ciphertext, and Validation results.
 
-## References
-* Course Materials: EEDG/CE 6370, UTD.
+
 * Intel SoC FPGA Embedded Design Suite (EDS) User Guide.
